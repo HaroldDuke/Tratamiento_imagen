@@ -1,7 +1,7 @@
 # Informe de resultados de tratamiento de imagen
 
 **Estudiante:** Harold Duque
-**Correo:** harold.duque@mercadolibre.com.co
+**Correo:** hdduque@ucundinamarca.edu.co
 **Curso:** Especialización — Tratamiento de Imagen
 **Fecha:** 19 de mayo de 2026
 **Tema:** Reconocimiento y tratamiento de una imagen de un perro utilizando YOLOv8 y OpenCV.
